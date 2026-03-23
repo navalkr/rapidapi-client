@@ -1,0 +1,114 @@
+[
+  {
+    "name": "userLogin",
+    "method": "POST",
+    "url": "{{baseUrl}}/auth/login"
+  },
+  {
+    "name": "Create Category",
+    "method": "POST",
+    "url": "{{baseUrl}}/categories"
+  },
+  {
+    "name": "Create Product",
+    "method": "POST",
+    "url": "{{baseUrl}}/products"
+  },
+  {
+    "name": "Check Inventory",
+    "method": "GET",
+    "url": "{{baseUrl}}/inventory/{{productId}}"
+  },
+  {
+    "name": "Add To Cart",
+    "method": "POST",
+    "url": "{{baseUrl}}/cart/add"
+  },
+  {
+    "name": "{{baseUrl}}/orders/{{orderId}}/confirms",
+    "method": "POST",
+    "url": "{{baseUrl}}/orders/{{orderId}}/confirms",
+    "headers": {},
+    "body": null
+  },
+  {
+    "name": "registerUser",
+    "method": "POST",
+    "url": "{{baseUrl}}/auth/register"
+  },
+  {
+    "name": "userLogin",
+    "method": "POST",
+    "url": "{{baseUrl}}/auth/login"
+  },
+  {
+    "name": "Create Category",
+    "method": "POST",
+    "url": "{{baseUrl}}/categories"
+  },
+  {
+    "name": "Create Product",
+    "method": "POST",
+    "url": "{{baseUrl}}/products"
+  },
+  {
+    "name": "Check Inventory",
+    "method": "GET",
+    "url": "{{baseUrl}}/inventory/{{productId}}"
+  },
+  {
+    "name": "Add To Cart",
+    "method": "POST",
+    "url": "{{baseUrl}}/cart/add"
+  },
+  {
+    "name": "Checkout",
+    "method": "POST",
+    "url": "{{baseUrl}}/orders/checkout"
+  },
+  {
+    "name": "Confirm Order",
+    "method": "POST",
+    "url": "{{baseUrl}}/orders/{{orderId}}/confirm"
+  },
+  {
+    "name": "registerUser",
+    "method": "POST",
+    "url": "{{baseUrl}}/auth/register"
+  },
+  {
+    "name": "userLogin",
+    "method": "POST",
+    "url": "{{baseUrl}}/auth/login"
+  },
+  {
+    "name": "Create Category",
+    "method": "POST",
+    "url": "{{baseUrl}}/categories"
+  },
+  {
+    "name": "Create Product",
+    "method": "POST",
+    "url": "{{baseUrl}}/products"
+  },
+  {
+    "name": "Check Inventory",
+    "method": "GET",
+    "url": "{{baseUrl}}/inventory/{{productId}}"
+  },
+  {
+    "name": "Add To Cart",
+    "method": "POST",
+    "url": "{{baseUrl}}/cart/add"
+  },
+  {
+    "name": "Checkout",
+    "method": "POST",
+    "url": "{{baseUrl}}/orders/checkout"
+  },
+  {
+    "name": "Confirm Order",
+    "method": "POST",
+    "url": "{{baseUrl}}/orders/{{orderId}}/confirm"
+  }
+]
